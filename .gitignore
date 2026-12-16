@@ -1,0 +1,5 @@
+a.out
+*.out
+*.exe
+*.dSYM/
+.DS_Store
