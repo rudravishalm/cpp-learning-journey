@@ -7,7 +7,7 @@ int main () {
     cout<<"Enter a number : ";
     cin>>num;
     int i;
-    for(i = 1; i <= num; i = i + 2) {
+    for(i = 2; i <= num; i = i + 2) {
         cout<<i<<endl;
     }
     return 0;
